@@ -1,0 +1,709 @@
+{
+  "updatedAt": "2026-12-10T13:09:41.795Z",
+  "theme": {
+    "mode": "dark",
+    "allowVisitorThemeToggle": true,
+    "accentPrimary": "#10b981",
+    "accentSecondary": "#6366f1",
+    "fontPairing": "editorial",
+    "borderRadius": "balanced",
+    "animationIntensity": "full",
+    "customCursor": true,
+    "ambientGlow": true,
+    "glassStrength": "medium"
+  },
+  "site": {
+    "brandName": "Awaneesh",
+    "brandHighlight": ".dev",
+    "siteTitle": "Awaneesh Vikram Singh — Senior Full Stack Engineer",
+    "metaDescription": "Senior Full Stack Engineer with 5+ years of experience building scalable enterprise applications using .NET Core, Web API, Angular, ReactJS, SQL Server, Azure DevOps, SAP & UKG integrations.",
+    "logoUrl": "",
+    "navCtaText": "Contact Me",
+    "navCtaLink": "#contact",
+    "footerTagline": "Architecting scalable .NET Core microservices, high-performance enterprise APIs, and modern Angular & React interfaces.",
+    "copyrightText": "Awaneesh Vikram Singh. All rights reserved.",
+    "showAdminLinkInFooter": true
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "label": "Hero",
+      "visible": true
+    },
+    {
+      "id": "marquee",
+      "label": "Tech Ribbon & Stats",
+      "visible": true
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "visible": true
+    },
+    {
+      "id": "skills",
+      "label": "Skills",
+      "visible": true
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "visible": true
+    },
+    {
+      "id": "experience",
+      "label": "Experience",
+      "visible": true
+    },
+    {
+      "id": "services",
+      "label": "Capabilities",
+      "visible": true
+    },
+    {
+      "id": "testimonials",
+      "label": "Endorsements",
+      "visible": false
+    },
+    {
+      "id": "blog",
+      "label": "Insights",
+      "visible": true
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "visible": true
+    }
+  ],
+  "sectionCopy": {
+    "skills": {
+      "eyebrow": "Technical Expertise",
+      "heading": "Enterprise Full-Stack, Cloud & Security Arsenal",
+      "subheading": "Deep hands-on mastery across .NET Core, Web API, Angular, ReactJS, relational databases, Azure DevOps CI/CD, and SAP/UKG enterprise integrations."
+    },
+    "projects": {
+      "eyebrow": "Key Enterprise Work",
+      "heading": "High-Scale Modules & Distributed Integrations",
+      "subheading": "Production systems serving 100,000+ users and 10,000+ daily requests—engineered for speed, reliability, and security compliance."
+    },
+    "experience": {
+      "eyebrow": "Career & Credentials",
+      "heading": "Professional Experience, Education & Cloud Certifications",
+      "subheading": "5+ years advancing from Scholar Trainee (WILP) to Senior Software Engineer at Wipro Limited, backed by an M.Tech from BITS Pilani and Google Cloud certifications."
+    },
+    "services": {
+      "eyebrow": "Core Capabilities",
+      "heading": "What I Architect & Deliver",
+      "subheading": "Open to impactful roles involving scalable backend systems, distributed applications, and cloud-native engineering."
+    },
+    "testimonials": {
+      "eyebrow": "Endorsements",
+      "heading": "Recommendations & Feedback",
+      "subheading": "Add real colleague or manager endorsements anytime from the Admin Studio."
+    },
+    "blog": {
+      "eyebrow": "Engineering Notes",
+      "heading": "Scalability, Security & Architecture Insights",
+      "subheading": "Practical lessons from optimizing enterprise .NET APIs, automating Azure DevOps pipelines, and integrating SAP & UKG at scale."
+    }
+  },
+  "socials": [
+    {
+      "id": "soc-linkedin",
+      "platform": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/awaneesh-singh-18235b175/"
+    },
+    {
+      "id": "soc-email",
+      "platform": "email",
+      "label": "Email",
+      "url": "mailto:awaneesh497@gmail.com"
+    },
+    {
+      "id": "soc-github",
+      "platform": "github",
+      "label": "GitHub",
+      "url": "https://github.com/awaneesh959891"
+    }
+  ],
+  "hero": {
+    "availabilityText": "Open to Scalable Backend, Distributed Systems & Cloud-Native Roles",
+    "availabilityStatus": "available",
+    "greeting": "Hello, I'm",
+    "name": "Awaneesh Vikram Singh",
+    "rotatingRoles": [
+      "Senior Full Stack Engineer",
+      ".NET Core & Microservices Architect",
+      "Angular & ReactJS Developer",
+      "Cloud DevOps & Security Specialist"
+    ],
+    "headline": "Engineering enterprise systems built for 100,000+ users.",
+    "subheadline": "Senior Full Stack Engineer with 5+ years of experience crafting scalable, high-performance applications using .NET Core, Web API, Angular, ReactJS, and SQL Server—with deep expertise in microservices, SAP/UKG integrations, Azure DevOps CI/CD, and SAST/DAST security hardening.",
+    "primaryCtaText": "Explore Key Projects",
+    "primaryCtaLink": "#projects",
+    "secondaryCtaText": "Get In Touch",
+    "secondaryCtaLink": "#contact",
+    "heroImageUrl": "",
+    "floatingBadges": [
+      ".NET Core & Web API",
+      "Angular & ReactJS",
+      "Azure DevOps & GCP",
+      "SAP & UKG Integrations"
+    ],
+    "codeSnippetTitle": "awaneesh.profile.ts",
+    "codeSnippetLines": [
+      "export const engineer = {",
+      "  name: \"Awaneesh Vikram Singh\",",
+      "  role: \"Senior Software Engineer @ Wipro\",",
+      "  location: \"Greater Noida, India\",",
+      "  stack: [\".NET Core\", \"Angular\", \"ReactJS\", \"SQL Server\"],",
+      "  scale: \"100,000+ users • 10K+ req/day • +30% API speed\",",
+      "  certifications: [\"GCP Cloud DevOps\", \"GCP Associate\"],",
+      "};"
+    ]
+  },
+  "marqueeItems": [
+    "ASP.NET Core",
+    "C#",
+    "Web API",
+    "Angular / AngularJS",
+    "ReactJS",
+    "JavaScript",
+    "SQL Server (MSSQL)",
+    "PostgreSQL",
+    "Oracle DB",
+    "Entity Framework & LINQ",
+    "Microservices",
+    "Azure DevOps CI/CD",
+    "Azure App Services",
+    "IIS Deployment",
+    "Google Cloud (GCP)",
+    "SAP Integrations",
+    "UKG SaaS",
+    "SAST & DAST Security",
+    "SOLID & Design Patterns",
+    "Git & GitHub Copilot"
+  ],
+  "stats": [
+    {
+      "id": "stat-1",
+      "value": 5,
+      "suffix": "+",
+      "label": "Years Experience",
+      "sublabel": "Enterprise .NET & Angular systems"
+    },
+    {
+      "id": "stat-2",
+      "value": 100,
+      "suffix": "K+",
+      "label": "Active Users",
+      "sublabel": "Across Wipro enterprise modules"
+    },
+    {
+      "id": "stat-3",
+      "value": 30,
+      "suffix": "%",
+      "label": "API Performance Boost",
+      "sublabel": "Query optimization & DB indexing"
+    },
+    {
+      "id": "stat-4",
+      "value": 8,
+      "suffix": "+",
+      "label": "Enterprise Modules",
+      "sublabel": "10,000+ daily requests handled"
+    }
+  ],
+  "about": {
+    "eyebrow": "Professional Summary",
+    "heading": "Building resilient distributed systems and high-availability enterprise platforms.",
+    "bioParagraphs": [
+      "I am a Senior Full Stack Engineer with 5+ years of experience building scalable, high-performance enterprise applications using .NET Core, Web API, Angular, ReactJS, and SQL Server. My work focuses on microservices architecture, API performance optimization, and designing scalable distributed systems with high availability.",
+      "At Wipro Limited, I have delivered 8+ mission-critical enterprise modules actively used by 100,000+ internal employees—integrating seamlessly with SAP, UKG SaaS, and logistics APIs (DHL, DTDC). Through targeted query optimization, indexing, Azure DevOps CI/CD automation, and SAST/DAST vulnerability remediation, I have improved API response times by 30% while ensuring secure, production-grade deployments across IIS and Azure environments."
+    ],
+    "avatarUrl": "",
+    "resumeUrl": "/uploads/Resume-1796908181673-eba77a2a.pdf",
+    "resumeButtonText": "Download Resume",
+    "location": "Greater Noida, India",
+    "email": "awaneesh497@gmail.com",
+    "phone": "+91 9598915806",
+    "yearsExperience": "5+ Years",
+    "currentRole": "Senior Software Engineer @ Wipro",
+    "highlights": [
+      {
+        "id": "hl-1",
+        "title": "Microservices & High-Load APIs",
+        "description": "30% faster API response times via query optimization, indexing, SOLID design patterns, and scalable .NET Core Web APIs.",
+        "icon": "Server"
+      },
+      {
+        "id": "hl-2",
+        "title": "Enterprise Integrations",
+        "description": "Production integrations with SAP Services, UKG SaaS Platform, and third-party logistics APIs (DHL, DTDC) at 10,000+ req/day.",
+        "icon": "Layers"
+      },
+      {
+        "id": "hl-3",
+        "title": "Cloud DevOps & Security",
+        "description": "Azure DevOps CI/CD pipelines, IIS & Azure App Services deployments, Google Cloud certifications, and SAST/DAST remediation.",
+        "icon": "Shield"
+      }
+    ]
+  },
+  "skillCategories": [
+    {
+      "id": "cat-backend",
+      "name": "Backend & Architecture",
+      "description": "Scalable distributed APIs, microservices, clean architecture, and enterprise data access.",
+      "icon": "Server",
+      "skills": [
+        {
+          "id": "sk-1",
+          "name": "C# / ASP.NET Core",
+          "level": 96,
+          "years": "5+ yrs",
+          "tag": "Expert"
+        },
+        {
+          "id": "sk-2",
+          "name": "Web API & .NET MVC",
+          "level": 95,
+          "years": "5+ yrs",
+          "tag": "Expert"
+        },
+        {
+          "id": "sk-3",
+          "name": "Entity Framework & LINQ",
+          "level": 93,
+          "years": "5+ yrs",
+          "tag": "Core"
+        },
+        {
+          "id": "sk-4",
+          "name": "Microservices & Distributed Systems",
+          "level": 90,
+          "years": "4 yrs",
+          "tag": "Scale"
+        },
+        {
+          "id": "sk-5",
+          "name": "SOLID, DI & Design Patterns",
+          "level": 94,
+          "years": "5 yrs",
+          "tag": "Arch"
+        }
+      ]
+    },
+    {
+      "id": "cat-frontend",
+      "name": "Frontend & Web UI",
+      "description": "Responsive, high-usability enterprise SPAs and modern JavaScript interfaces.",
+      "icon": "Layout",
+      "skills": [
+        {
+          "id": "sk-6",
+          "name": "Angular & AngularJS",
+          "level": 93,
+          "years": "5+ yrs",
+          "tag": "Core"
+        },
+        {
+          "id": "sk-7",
+          "name": "ReactJS",
+          "level": 86,
+          "years": "2+ yrs",
+          "tag": "Modern"
+        },
+        {
+          "id": "sk-8",
+          "name": "JavaScript",
+          "level": 92,
+          "years": "5+ yrs",
+          "tag": "Core"
+        },
+        {
+          "id": "sk-9",
+          "name": "HTML5 & CSS3",
+          "level": 92,
+          "years": "5+ yrs",
+          "tag": "UI"
+        }
+      ]
+    },
+    {
+      "id": "cat-data-int",
+      "name": "Databases & Enterprise Integrations",
+      "description": "High-volume relational tuning and real-time enterprise ecosystem connectivity.",
+      "icon": "Database",
+      "skills": [
+        {
+          "id": "sk-10",
+          "name": "MSSQL (SQL Server) & Query Tuning",
+          "level": 95,
+          "years": "5+ yrs",
+          "tag": "Expert"
+        },
+        {
+          "id": "sk-11",
+          "name": "PostgreSQL & Oracle DB",
+          "level": 86,
+          "years": "3+ yrs",
+          "tag": "Data"
+        },
+        {
+          "id": "sk-12",
+          "name": "SAP Services Integration",
+          "level": 90,
+          "years": "4 yrs",
+          "tag": "Enterprise"
+        },
+        {
+          "id": "sk-13",
+          "name": "UKG SaaS & Logistics APIs (DHL/DTDC)",
+          "level": 90,
+          "years": "4 yrs",
+          "tag": "API"
+        }
+      ]
+    },
+    {
+      "id": "cat-devops-sec",
+      "name": "Cloud, DevOps & Security",
+      "description": "Automated CI/CD delivery, multi-environment deployments, and vulnerability remediation.",
+      "icon": "Shield",
+      "skills": [
+        {
+          "id": "sk-14",
+          "name": "Azure DevOps (CI/CD Pipelines)",
+          "level": 92,
+          "years": "4 yrs",
+          "tag": "DevOps"
+        },
+        {
+          "id": "sk-15",
+          "name": "Azure App Services & IIS",
+          "level": 92,
+          "years": "5 yrs",
+          "tag": "Cloud"
+        },
+        {
+          "id": "sk-16",
+          "name": "Google Cloud Platform (Certified DevOps)",
+          "level": 88,
+          "years": "3 yrs",
+          "tag": "GCP"
+        },
+        {
+          "id": "sk-17",
+          "name": "SAST & DAST Security Remediation",
+          "level": 91,
+          "years": "4 yrs",
+          "tag": "Security"
+        },
+        {
+          "id": "sk-18",
+          "name": "Git, GitHub & GitHub Copilot",
+          "level": 94,
+          "years": "5 yrs",
+          "tag": "Workflow"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-enterprise-workflow",
+      "title": "Enterprise Workflow & Automation Suite",
+      "tagline": "8+ mission-critical enterprise modules serving 100,000+ Wipro users globally.",
+      "category": "Enterprise",
+      "featured": true,
+      "year": "2025",
+      "imageUrl": "",
+      "accentColor": "#10b981",
+      "description": "Led full-stack development and delivery of core enterprise modules—including Letters, Goods Transfer, HR Automation, WiproCares, BusinessCard, and EBC—supporting high concurrent traffic of 10,000+ daily requests.",
+      "challenge": "Disparate legacy workflows struggled with concurrency bottlenecks, slow page loads, and manual cross-system handoffs across a 100,000+ employee organization.",
+      "solution": "Architected modular .NET Core Web APIs backed by tuned SQL Server schemas and responsive Angular SPAs, backed by automated Azure DevOps CI/CD pipelines across IIS and Azure.",
+      "impact": "Delivered 8+ production modules actively adopted by 100,000+ internal employees with high availability, 30% faster API response times, and streamlined operations.",
+      "metrics": "100K+ Users • 10K+ req/day",
+      "techStack": [
+        ".NET Core",
+        "Web API",
+        "Angular",
+        "SQL Server",
+        "SAP",
+        "Azure DevOps"
+      ],
+      "liveUrl": "",
+      "githubUrl": ""
+    },
+    {
+      "id": "proj-ukg-hr-automation",
+      "title": "HR Automation & UKG SaaS Integration",
+      "tagline": "End-to-end workforce workflow automation integrated with UKG SaaS and SAP.",
+      "category": "Integrations",
+      "featured": true,
+      "year": "2025",
+      "imageUrl": "",
+      "accentColor": "#6366f1",
+      "description": "Designed and implemented scalable REST APIs connecting internal enterprise HR applications with the UKG SaaS platform and SAP backend services to automate employee lifecycle workflows.",
+      "challenge": "Manual HR data synchronization across UKG and SAP systems caused processing delays, high operational effort, and inconsistent employee records.",
+      "solution": "Built resilient, fault-tolerant .NET Core integration services with structured validation, asynchronous workflow handling, and clean Angular dashboards for real-time status visibility.",
+      "impact": "Automated repetitive HR workflows across the enterprise, significantly reducing manual processing effort and improving data accuracy and operational efficiency.",
+      "metrics": "SAP + UKG Integrated • High Availability",
+      "techStack": [
+        "ASP.NET Core",
+        "C#",
+        "UKG SaaS",
+        "SAP Services",
+        "Angular",
+        "MSSQL"
+      ],
+      "liveUrl": "",
+      "githubUrl": ""
+    },
+    {
+      "id": "proj-logistics-goods-transfer",
+      "title": "Goods Transfer & Logistics API Hub (DHL / DTDC)",
+      "tagline": "Real-time enterprise shipment tracking and asset transfer orchestration.",
+      "category": "Integrations",
+      "featured": true,
+      "year": "2024",
+      "imageUrl": "",
+      "accentColor": "#06b6d4",
+      "description": "Engineered the enterprise Goods Transfer module integrating third-party carrier APIs (DHL and DTDC) with internal SAP systems for real-time shipment tracking and automated dispatch workflows.",
+      "challenge": "Disconnected carrier tracking and unreliable third-party call patterns led to delayed visibility and inconsistent status updates during asset transfers.",
+      "solution": "Implemented resilient REST API connectors with retry/timeout policies, optimized database persistence, and streamlined Angular views providing instant shipment visibility.",
+      "impact": "Enabled reliable real-time data exchange with DHL and DTDC, improving system reliability, tracking transparency, and end-to-end response time.",
+      "metrics": "DHL & DTDC APIs • Real-Time Sync",
+      "techStack": [
+        "ASP.NET Core",
+        "Web API",
+        "DHL API",
+        "DTDC API",
+        "SAP",
+        "SQL Server"
+      ],
+      "liveUrl": "",
+      "githubUrl": ""
+    },
+    {
+      "id": "proj-api-perf-security",
+      "title": "API Performance & SAST/DAST Security Hardening",
+      "tagline": "30% latency reduction, CI/CD release automation, and enterprise compliance remediation.",
+      "category": "DevOps & Security",
+      "featured": false,
+      "year": "2025",
+      "imageUrl": "",
+      "accentColor": "#f59e0b",
+      "description": "Spearheaded backend performance tuning, database indexing, Azure DevOps CI/CD standardization, and comprehensive SAST/DAST vulnerability remediation across production .NET and Angular applications.",
+      "challenge": "High-load enterprise endpoints suffered from query bottlenecks while strict enterprise security audits required zero critical SAST/DAST findings prior to release.",
+      "solution": "Profiled hot SQL Server queries, introduced strategic indexing and efficient EF/LINQ access patterns, automated Azure DevOps release pipelines to IIS & Azure, and remediated SAST/DAST vulnerabilities.",
+      "impact": "Achieved 30% improvement in API response times under peak load, accelerated release velocity, and ensured 100% enterprise security compliance.",
+      "metrics": "-30% API Latency • SAST/DAST Compliant",
+      "techStack": [
+        ".NET Core",
+        "SQL Server",
+        "Azure DevOps",
+        "IIS",
+        "Azure App Services",
+        "SAST/DAST"
+      ],
+      "liveUrl": "",
+      "githubUrl": ""
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-wipro-sse",
+      "role": "Senior Software Engineer",
+      "company": "Wipro Limited",
+      "location": "Greater Noida, India",
+      "period": "Dec 2025 — Present",
+      "type": "Full-Time",
+      "summary": "Architecting scalable enterprise .NET Core, Web API, and Angular systems engineered for high concurrency, automated cloud delivery, and enterprise security compliance.",
+      "achievements": [
+        "Designed and architected scalable enterprise applications using .NET Core, Web API, and Angular, supporting high concurrent users under high-volume workloads.",
+        "Improved API response time by 30% and enhanced system throughput under high-load conditions through query optimization, indexing, and efficient data access strategies.",
+        "Led CI/CD implementation using Azure DevOps, reducing release time and enabling fast, automated, and reliable deployments across environments.",
+        "Owned deployment lifecycle across IIS and Azure environments, ensuring scalable, fault-tolerant, and production-ready systems.",
+        "Led security remediation efforts by resolving critical SAST/DAST vulnerabilities, improving application compliance and reducing security risks.",
+        "Contributed to microservices architecture design, including scalable system integration and improving modular system performance.",
+        "Collaborated in system design discussions, ensuring scalable architecture, optimized performance, and maintainable code standards across distributed systems."
+      ],
+      "techStack": [
+        ".NET Core",
+        "Web API",
+        "Angular",
+        "SQL Server",
+        "Microservices",
+        "Azure DevOps",
+        "IIS",
+        "Azure",
+        "SAST/DAST"
+      ]
+    },
+    {
+      "id": "exp-wipro-wilp",
+      "role": "Scholar Trainee (WILP)",
+      "company": "Wipro Limited",
+      "location": "India",
+      "period": "Sep 2021 — Nov 2025",
+      "type": "Full-Time",
+      "summary": "Built and modernized enterprise .NET and Angular applications, RESTful APIs, and production modules while completing an M.Tech in Software Systems from BITS Pilani.",
+      "achievements": [
+        "Developed enterprise applications using .NET and Angular across multiple high-adoption internal modules (Letters, Goods Transfer, HR Automation, WiproCares, BusinessCard, EBC).",
+        "Built and consumed RESTful APIs for scalable front-end/back-end integration with SAP, UKG SaaS, and third-party logistics services (DHL, DTDC).",
+        "Migrated legacy applications to modern, scalable architecture.",
+        "Supported deployment, debugging, and production issue resolution across enterprise environments.",
+        "Collaborated with Agile teams, contributing to code reviews and development best practices."
+      ],
+      "techStack": [
+        ".NET",
+        "C#",
+        "Web API",
+        "Angular",
+        "AngularJS",
+        "SQL Server",
+        "SAP",
+        "UKG",
+        "Git"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-bits",
+      "degree": "M.Tech — Software Systems",
+      "institution": "Birla Institute of Technology and Science (BITS), Pilani",
+      "period": "2022 — 2025",
+      "details": "Postgraduate specialization in Software Systems, distributed computing, and scalable enterprise engineering."
+    },
+    {
+      "id": "cert-gcp-devops",
+      "degree": "Google Cloud Certified: Professional Cloud DevOps Engineer",
+      "institution": "Google Cloud",
+      "period": "Certified",
+      "details": "Site reliability engineering, CI/CD automation, observability, and cloud-native operational excellence."
+    },
+    {
+      "id": "cert-gcp-ace",
+      "degree": "Google Cloud Certified: Associate Cloud Engineer",
+      "institution": "Google Cloud",
+      "period": "Certified",
+      "details": "Deploying, monitoring, and managing enterprise cloud infrastructure and scalable services on GCP."
+    }
+  ],
+  "services": [
+    {
+      "id": "srv-1",
+      "title": "Scalable Backend & Microservices",
+      "tagline": "High-availability .NET Core & distributed systems",
+      "description": "Designing resilient ASP.NET Core Web APIs, clean microservices, and high-throughput SQL Server / PostgreSQL data architectures built for 100,000+ users.",
+      "icon": "Server",
+      "badge": "Core Strength",
+      "deliverables": [
+        "Microservices & SOLID architecture design",
+        "RESTful API engineering & 30%+ latency tuning",
+        "SQL Server / PostgreSQL indexing & optimization",
+        "SAP, UKG & third-party API integrations"
+      ]
+    },
+    {
+      "id": "srv-2",
+      "title": "Enterprise Full-Stack Applications",
+      "tagline": "Modern Angular & ReactJS paired with .NET",
+      "description": "Delivering intuitive, fast enterprise SPAs and migrating legacy systems into clean, maintainable modern full-stack platforms.",
+      "icon": "Layout",
+      "badge": "End-to-End",
+      "deliverables": [
+        "Angular & ReactJS SPA architecture",
+        "Legacy-to-modern application migration",
+        "High-concurrency workflow & automation modules",
+        "Agile delivery, code reviews & best practices"
+      ]
+    },
+    {
+      "id": "srv-3",
+      "title": "Cloud DevOps & Security Hardening",
+      "tagline": "Automated CI/CD & SAST/DAST compliance",
+      "description": "Streamlining deployment lifecycles across Azure App Services, IIS, and Google Cloud while eliminating security vulnerabilities before production.",
+      "icon": "Shield",
+      "badge": "GCP Certified",
+      "deliverables": [
+        "Azure DevOps CI/CD pipeline automation",
+        "Zero-friction IIS & Azure deployments",
+        "Critical SAST & DAST vulnerability remediation",
+        "Secure coding standards & compliance audits"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "quote": "Add endorsements from your managers, architects, or peers here via the Admin Dashboard and toggle the Endorsements section visible anytime.",
+      "author": "Add Colleague Name",
+      "role": "Engineering Manager",
+      "company": "Organization",
+      "rating": 5,
+      "avatarUrl": ""
+    }
+  ],
+  "blogPosts": [
+    {
+      "id": "post-1",
+      "title": "Achieving 30% Faster .NET Core APIs Under 10,000+ Daily Enterprise Requests",
+      "excerpt": "How targeted SQL Server indexing, execution plan analysis, and lean Entity Framework / LINQ access patterns unlocked major throughput gains.",
+      "content": "When an enterprise module scales to 100,000+ users and 10,000+ daily requests, small inefficiencies compound quickly under concurrent load.\n\nBy profiling slow Web API endpoints end-to-end, eliminating unnecessary ORM tracking on read paths, restructuring chatty queries, and adding targeted covering indexes in SQL Server, we cut API response times by 30% while significantly boosting peak throughput.\n\nThe key lesson: always pair application telemetry with database execution plans before rewriting code—most performance leaps come from aligning data access with how SQL Server indexes and caches data.",
+      "date": "Nov 2026",
+      "readTime": "5 min read",
+      "tags": [
+        ".NET Core",
+        "SQL Server",
+        "Performance"
+      ],
+      "coverUrl": "",
+      "published": true
+    },
+    {
+      "id": "post-2",
+      "title": "Reliable Enterprise Integrations: Connecting .NET Core with SAP, UKG & Logistics APIs",
+      "excerpt": "Architectural patterns for fault-tolerant REST integrations across SAP Services, UKG SaaS, and real-time DHL/DTDC carrier feeds.",
+      "content": "Integrating enterprise systems like SAP, UKG SaaS, and external courier networks (DHL, DTDC) requires designing for partial failure, schema evolution, and high concurrency from day one.\n\nDecoupling integration boundaries behind clean service interfaces, enforcing strict request/response validation, and logging structured correlation telemetry makes debugging production issues fast and keeps user-facing Angular SPAs responsive even when upstream systems experience latency spikes.",
+      "date": "Oct 2026",
+      "readTime": "6 min read",
+      "tags": [
+        "Microservices",
+        "SAP",
+        "UKG",
+        "Integrations"
+      ],
+      "coverUrl": "",
+      "published": true
+    },
+    {
+      "id": "post-3",
+      "title": "Embedding SAST/DAST Security Remediation into Azure DevOps CI/CD Pipelines",
+      "excerpt": "Moving security compliance left so every IIS and Azure deployment ships hardened, auditable, and production-ready.",
+      "content": "Security vulnerabilities shouldn't be discovered days before a major production release. By integrating SAST and DAST scanning directly into Azure DevOps CI/CD pipelines and pairing them with secure coding reviews, teams catch injection vectors, misconfigured headers, and dependency flaws early.\n\nCombined with repeatable automated deployments across IIS and Azure App Services, security becomes a built-in accelerator for reliable enterprise delivery rather than a last-minute bottleneck.",
+      "date": "Sep 2026",
+      "readTime": "5 min read",
+      "tags": [
+        "Azure DevOps",
+        "SAST/DAST",
+        "Cloud Security"
+      ],
+      "coverUrl": "",
+      "published": true
+    }
+  ],
+  "contact": {
+    "eyebrow": "Get In Touch",
+    "heading": "Let's Connect on Scalable Systems & Engineering Roles",
+    "subheading": "Open to exciting opportunities involving scalable backend systems, distributed applications, and cloud-native full-stack development. Send a message directly to my Admin Inbox or reach out via email or LinkedIn.",
+    "availabilityNote": "Based in Greater Noida, India • Open to scalable backend, full-stack, and cloud-native engineering roles.",
+    "responseTime": "Typically responds within 24 hours",
+    "formSuccessMessage": "Thank you for reaching out! Your message has been saved directly to Awaneesh's Admin Inbox and he will respond shortly."
+  }
+}

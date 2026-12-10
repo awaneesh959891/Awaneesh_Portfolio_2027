@@ -1,0 +1,17 @@
+# dependencies
+/node_modules
+
+# build outputs
+/dist
+
+# misc
+.DS_Store
+*.pem
+.env*
+
+# runtime local auth, messages, analytics & user uploads
+/data/auth.json
+/data/messages.json
+/data/analytics.json
+/uploads/*
+!/uploads/.gitkeep
