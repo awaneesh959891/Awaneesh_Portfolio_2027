@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:09:41.795Z",
+  "updatedAt": "2026-12-10T13:16:28.817Z",
   "theme": {
     "mode": "dark",
     "allowVisitorThemeToggle": true,
@@ -224,7 +224,7 @@
       "At Wipro Limited, I have delivered 8+ mission-critical enterprise modules actively used by 100,000+ internal employees—integrating seamlessly with SAP, UKG SaaS, and logistics APIs (DHL, DTDC). Through targeted query optimization, indexing, Azure DevOps CI/CD automation, and SAST/DAST vulnerability remediation, I have improved API response times by 30% while ensuring secure, production-grade deployments across IIS and Azure environments."
     ],
     "avatarUrl": "",
-    "resumeUrl": "/uploads/Resume-1796908181673-eba77a2a.pdf",
+    "resumeUrl": "",
     "resumeButtonText": "Download Resume",
     "location": "Greater Noida, India",
     "email": "awaneesh497@gmail.com",

@@ -5,8 +5,11 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 export const ROOT_DIR = path.resolve(__dirname, "..");
-export const DATA_DIR = path.join(ROOT_DIR, "data");
-export const UPLOADS_DIR = path.join(ROOT_DIR, "uploads");
+const STORAGE_ROOT = process.env.STORAGE_DIR
+  ? path.resolve(process.env.STORAGE_DIR)
+  : ROOT_DIR;
+export const DATA_DIR = path.join(STORAGE_ROOT, "data");
+export const UPLOADS_DIR = path.join(STORAGE_ROOT, "uploads");
 
 const PORTFOLIO_PATH = path.join(DATA_DIR, "portfolio.json");
 const MESSAGES_PATH = path.join(DATA_DIR, "messages.json");

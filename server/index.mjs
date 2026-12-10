@@ -31,9 +31,11 @@ import {
 
 const isProd = process.argv.includes("--prod") || process.env.NODE_ENV === "production";
 const PORT = Number(process.env.PORT || 3000);
+const HOST = process.env.HOST || (isProd ? "0.0.0.0" : "127.0.0.1");
 
 async function createApp() {
   const app = express();
+  app.set("trust proxy", 1);
   app.use(express.json({ limit: "15mb" }));
 
   // Ensure uploads dir exists and serve uploaded assets
@@ -90,15 +92,15 @@ async function createApp() {
         return res.status(401).json({ error: "Incorrect password. Default password is admin123." });
       }
       const token = await createSessionToken();
-      setSessionCookie(res, token);
+      setSessionCookie(res, token, req);
       res.json({ authenticated: true });
     } catch (err) {
       res.status(500).json({ error: err.message || "Authentication failed." });
     }
   });
 
-  app.post("/api/auth/logout", (_req, res) => {
-    clearSessionCookie(res);
+  app.post("/api/auth/logout", (req, res) => {
+    clearSessionCookie(res, req);
     res.json({ authenticated: false });
   });
 
@@ -275,10 +277,13 @@ async function createApp() {
 }
 
 createApp().then((app) => {
-  app.listen(PORT, "127.0.0.1", () => {
+  app.listen(PORT, HOST, () => {
+    const displayHost = HOST === "0.0.0.0" ? "localhost" : HOST;
     console.log(
-      `\n  Portfolio Studio running at http://localhost:${PORT} (${isProd ? "production" : "development"})`
+      `\n  Portfolio Studio running at http://${displayHost}:${PORT} (${isProd ? "production" : "development"})`
     );
-    console.log(`  Admin Dashboard: http://localhost:${PORT}/admin (default password: admin123)\n`);
+    console.log(
+      `  Admin Dashboard: http://${displayHost}:${PORT}/admin (set ADMIN_PASSWORD env var in production)\n`
+    );
   });
 });

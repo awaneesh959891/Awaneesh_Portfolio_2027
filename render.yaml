@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: awaneesh-portfolio
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm run start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ADMIN_PASSWORD
+        sync: false
+    # Optional: Upgrade to a paid Render plan & uncomment below to persist data/ and uploads/ across deploys:
+    # disk:
+    #   name: portfolio-storage
+    #   mountPath: /var/data
+    #   sizeGB: 1
+    # Then also add envVar:
+    #   - key: STORAGE_DIR
+    #     value: /var/data
